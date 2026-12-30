@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">កត់ត្រាថ្លឹងស្រូវ</string>
+    
+    <!-- App Shortcuts (បង្ហាញពេលសង្កត់លើ App Icon) -->
+    <string name="shortcut_weighing_short">🌾 ថ្លឹងស្រូវ</string>
+    <string name="shortcut_weighing_long">🌾 បញ្ចូលទម្ងន់ស្រូវរហ័ស</string>
+    
+    <string name="shortcut_history_short">📑 ប្រវត្តិ</string>
+    <string name="shortcut_history_long">📑 ប្រវត្តិប្រតិបត្តិការថ្លឹង</string>
+    
+    <string name="shortcut_reports_short">📊 របាយការណ៍</string>
+    <string name="shortcut_reports_long">📊 របាយការណ៍ &amp; វិក្កយបត្រ</string>
+    
+    <string name="shortcut_customers_short">👥 អតិថិជន</string>
+    <string name="shortcut_customers_long">👥 បញ្ជីឈ្មោះអតិថិជន</string>
+</resources>

@@ -1,0 +1,100 @@
+name: rice_weight_manager
+description: "កម្មវិធីកត់ត្រាថ្លឹងស្រូវ - Rice Weight Manager for Cambodian rice traders"
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.6.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  
+  # Navigation
+  go_router: ^14.8.1
+  
+  # Database
+  drift: ^2.22.1
+  sqlite3_flutter_libs: ^0.5.28
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  
+  # UI & Design
+  google_fonts: ^6.2.1
+  fl_chart: ^0.70.2
+  
+  # PDF & Printing
+  pdf: ^3.11.2
+  printing: ^5.13.5
+  
+  # Excel
+  excel: ^4.0.6
+  
+  # Date & Formatting
+  intl: ^0.19.0
+  
+  # Utilities
+  uuid: ^4.5.1
+  share_plus: ^10.1.4
+  collection: ^1.19.0
+
+  # GPS & Offline Land Measurement (No GMS required)
+  geolocator: ^13.0.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  image_picker: ^1.2.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.22.1
+  build_runner: ^2.4.14
+  riverpod_generator: ^2.6.3
+  custom_lint:
+  riverpod_lint: ^2.6.3
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  adaptive_icon_background: "#007A00"
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+  min_sdk_android: 21
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/planning/
+    - assets/fonts/
+    - assets/farm/
+    - assets/smallicon/
+  fonts:
+    - family: KhmerOS
+      fonts:
+        - asset: assets/fonts/KhmerOS-Regular.ttf
+        - asset: assets/fonts/KhmerOS-Bold.ttf
+          weight: 700
+    - family: KhmerOSBattambang
+      fonts:
+        - asset: assets/fonts/KhmerOSbattambang.ttf
+    - family: Kantumruy
+      fonts:
+        - asset: assets/fonts/Kantumruy-Regular.ttf
+        - asset: assets/fonts/Kantumruy-Bold.ttf
+          weight: 700
+    - family: NotoSansKhmer
+      fonts:
+        - asset: assets/fonts/NotoSansKhmer-Regular.ttf
+        - asset: assets/fonts/NotoSansKhmer-Bold.ttf
+          weight: 700
+

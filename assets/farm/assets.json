@@ -1,0 +1,918 @@
+{
+  "note": "World dimensions must be configured per asset; these images are illustrative, not surveyed dimensions.",
+  "assets": [
+    {
+      "id": "house_red",
+      "file": "01_01_house_red.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "house_blue",
+      "file": "01_02_house_blue.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "barn_red",
+      "file": "01_03_barn_red.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "chicken_coop",
+      "file": "01_04_chicken_coop.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "cow_shed",
+      "file": "01_05_cow_shed.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "pig_shed",
+      "file": "01_06_pig_shed.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "greenhouse",
+      "file": "01_07_greenhouse.png",
+      "category": "buildings",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "stilt_hut",
+      "file": "02_01_stilt_hut.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "gazebo",
+      "file": "02_02_gazebo.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "windmill",
+      "file": "02_03_windmill.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "water_tower",
+      "file": "02_04_water_tower.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "silo",
+      "file": "02_05_silo.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "well",
+      "file": "02_06_well.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "water_tap",
+      "file": "02_07_water_tap.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "solar_panel",
+      "file": "02_08_solar_panel.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "street_lamp",
+      "file": "02_09_street_lamp.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "garden_lamp",
+      "file": "02_10_garden_lamp.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "flower_arch",
+      "file": "02_11_flower_arch.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "fountain",
+      "file": "02_12_fountain.png",
+      "category": "utilities",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "mango_tree",
+      "file": "03_01_mango_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "jackfruit_tree",
+      "file": "03_02_jackfruit_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "coconut_tree",
+      "file": "03_03_coconut_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "banana_tree",
+      "file": "03_04_banana_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "papaya_tree",
+      "file": "03_05_papaya_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "pink_flower_tree",
+      "file": "03_06_pink_flower_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "orange_tree",
+      "file": "03_07_orange_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "green_tree",
+      "file": "03_08_green_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "cherry_blossom_tree",
+      "file": "03_09_cherry_blossom_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "yellow_flower_tree",
+      "file": "03_10_yellow_flower_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "extra_tree",
+      "file": "03_11_extra_tree.png",
+      "category": "trees",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "rice_bed",
+      "file": "04_01_rice_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "corn_bed",
+      "file": "04_02_corn_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "leafy_crop_bed",
+      "file": "04_03_leafy_crop_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "cabbage_bed",
+      "file": "04_04_cabbage_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "lettuce_bed",
+      "file": "04_05_lettuce_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "tomato_bed",
+      "file": "04_06_tomato_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "eggplant_bed",
+      "file": "04_07_eggplant_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "chili_bed",
+      "file": "04_08_chili_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "climbing_crop_bed",
+      "file": "04_09_climbing_crop_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "watermelon_bed",
+      "file": "04_10_watermelon_bed.png",
+      "category": "crops",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "pond",
+      "file": "05_01_pond.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "waterfall",
+      "file": "05_02_waterfall.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "rock_water",
+      "file": "05_03_rock_water.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "red_flowers",
+      "file": "05_04_red_flowers.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "purple_flowers",
+      "file": "05_05_purple_flowers.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "yellow_flowers",
+      "file": "05_06_yellow_flowers.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "white_flowers",
+      "file": "05_07_white_flowers.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "pink_flowers",
+      "file": "05_08_pink_flowers.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "sunflowers",
+      "file": "05_09_sunflowers.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "flower_bush",
+      "file": "05_10_flower_bush.png",
+      "category": "landscape",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "white_fence",
+      "file": "06_01_white_fence.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "wood_fence",
+      "file": "06_02_wood_fence.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "bamboo_fence",
+      "file": "06_03_bamboo_fence.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "stone_wall",
+      "file": "06_04_stone_wall.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "iron_fence",
+      "file": "06_05_iron_fence.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "hedge",
+      "file": "06_06_hedge.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "wood_gate",
+      "file": "06_07_wood_gate.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "iron_gate",
+      "file": "06_08_iron_gate.png",
+      "category": "fences",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "grass_tile",
+      "file": "07_01_grass_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "soil_tile",
+      "file": "07_02_soil_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "crop_tile",
+      "file": "07_03_crop_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "sand_tile",
+      "file": "07_04_sand_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "stone_tile",
+      "file": "07_05_stone_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "cobblestone_tile",
+      "file": "07_06_cobblestone_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "brick_tile",
+      "file": "07_07_brick_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "concrete_tile",
+      "file": "07_08_concrete_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "road_tile",
+      "file": "07_09_road_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "dirt_path_tile",
+      "file": "07_10_dirt_path_tile.png",
+      "category": "terrain",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "cow",
+      "file": "08_01_cow.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "brown_cow",
+      "file": "08_02_brown_cow.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "buffalo",
+      "file": "08_03_buffalo.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "goat",
+      "file": "08_04_goat.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "sheep",
+      "file": "08_05_sheep.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "pig",
+      "file": "08_06_pig.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "chicken",
+      "file": "08_07_chicken.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "rooster",
+      "file": "08_08_rooster.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "duck",
+      "file": "08_09_duck.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "goose",
+      "file": "08_10_goose.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "tractor",
+      "file": "08_11_tractor.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "hay_cart",
+      "file": "08_12_hay_cart.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "wheelbarrow",
+      "file": "08_13_wheelbarrow.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "hay_bale",
+      "file": "08_14_hay_bale.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    },
+    {
+      "id": "vegetable_crate",
+      "file": "08_15_vegetable_crate.png",
+      "category": "animals_tools",
+      "image_size_px": [
+        512,
+        512
+      ],
+      "world_width_m": null,
+      "world_length_m": null
+    }
+  ]
+}

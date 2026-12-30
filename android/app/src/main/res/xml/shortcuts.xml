@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shortcut_weighing"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_scale"
+        android:shortcutShortLabel="@string/shortcut_weighing_short"
+        android:shortcutLongLabel="@string/shortcut_weighing_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.riceweight.rice_weight_manager"
+            android:targetClass="com.riceweight.rice_weight_manager.MainActivity">
+            <extra android:name="route" android:value="/weighing" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_history"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_history"
+        android:shortcutShortLabel="@string/shortcut_history_short"
+        android:shortcutLongLabel="@string/shortcut_history_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.riceweight.rice_weight_manager"
+            android:targetClass="com.riceweight.rice_weight_manager.MainActivity">
+            <extra android:name="route" android:value="/history" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_reports"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_planning"
+        android:shortcutShortLabel="@string/shortcut_reports_short"
+        android:shortcutLongLabel="@string/shortcut_reports_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.riceweight.rice_weight_manager"
+            android:targetClass="com.riceweight.rice_weight_manager.MainActivity">
+            <extra android:name="route" android:value="/reports" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="shortcut_customers"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_scale"
+        android:shortcutShortLabel="@string/shortcut_customers_short"
+        android:shortcutLongLabel="@string/shortcut_customers_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.riceweight.rice_weight_manager"
+            android:targetClass="com.riceweight.rice_weight_manager.MainActivity">
+            <extra android:name="route" android:value="/customers" />
+        </intent>
+    </shortcut>
+</shortcuts>

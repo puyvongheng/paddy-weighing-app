@@ -1,0 +1,1 @@
+Smart Land KH assets - 512x512 transparent PNG. Extracted from an AI-generated composite image using segmentation. Some assets may have imperfect edges or neighboring elements. Set real-world dimensions separately in your app.
